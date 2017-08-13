@@ -1,0 +1,2 @@
+# OfficeCat Configuration
+If you wish to use the bundled version office cat all you need to do is copy rzb_officecat.conf.sample to rzb_officecat.conf. If you are using another version of OfficeCat you will need to update the OFFICECAT_PATH appropriately.
