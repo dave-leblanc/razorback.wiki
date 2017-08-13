@@ -5,10 +5,14 @@ There are two routes that can be taken to install razorback, the first is using 
 
 We currently support the following platforms:
 
-Debian 6.0
-FreeBSD 8.1
-Redhat Enterprise Linux 6.0
-Ubuntu 10.04 LTS
+* CentOS 7.0
+
+Previously supported Operating Systems and Platforms
+* Debian 6.0
+* FreeBSD 8.1
+* Redhat Enterprise Linux 6.0
+* Ubuntu 10.04 LTS
+
 We support these OS's on both i386 and amd64/x86_64 hardware.
 
 ## Dependencies
