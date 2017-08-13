@@ -3,9 +3,9 @@ IMPORTANT before submitting patches or enhancements to Razorback you must read a
 
 ## Razorback Documentation
 
-Razorback Manual
-Developers Guide
-API Documentation
+* Razorback Manual
+* Developers Guide
+* API Documentation
 
 ## OLD Mailing Lists
 
