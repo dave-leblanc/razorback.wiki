@@ -23,17 +23,21 @@ You will need to download and extract the latest tarball from here. At the time 
 
 Now you can build the code (to enable and disable nuggets see "./configure --help"):
 
-`cd razorback-0.2.5
+```
+cd razorback-0.2.5
 ./configure --prefix=/usr/local/razorback
 make
-make install`
+make install
+```
+
 
 This will have install a full razorback install into /usr/local/razorback, at this stage we recomend isolating razorback from the normal prefix's (/usr, /usr/local) to make it easier to upgrade.
 
 ## Setup the Database
 
 The database schema is installed by the dispatcher, to setup the database you can do something along the lines of the following:
-`$ cd /usr/local/razorback/share/razorback
+```
+$ cd /usr/local/razorback/share/razorback
 $ mysql -uroot -p
 Enter password: 
 mysql> create database razorback;
@@ -48,7 +52,8 @@ mysql> \. razorback-data.sql
 ......
 mysql> \q
 Bye
-$`
+$
+```
 
 
 ## Setup ActiveMQ
