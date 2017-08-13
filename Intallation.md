@@ -27,6 +27,7 @@ Now you can build the code (to enable and disable nuggets see "./configure --hel
 ./configure --prefix=/usr/local/razorback
 make
 make install`
+
 This will have install a full razorback install into /usr/local/razorback, at this stage we recomend isolating razorback from the normal prefix's (/usr, /usr/local) to make it easier to upgrade.
 
 ## Setup the Database
@@ -48,6 +49,8 @@ mysql> \. razorback-data.sql
 mysql> \q
 Bye
 $`
+
+
 ## Setup ActiveMQ
 
 Follow the installation instructions for your platform to get ActiveMQ installed and running.
@@ -57,6 +60,7 @@ For Ubuntu and Debian we like this guide: http://www.jmkg.co.uk/2010/08/31/insta
 At the very minimum you will need to enable stomp in the transporConnectors section of activemq.xml:
 
 `<transportConnector name="stomp" uri="stomp://0.0.0.0:61612?transport.closeAsync=false"/>`
+
 If you wish to use authentication or SSL you will need to configure ActiveMQ for them using the following references:
 
 SSL: [http://activemq.apache.org/how-do-i-use-ssl.html](http://activemq.apache.org/how-do-i-use-ssl.html)
