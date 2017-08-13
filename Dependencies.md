@@ -36,7 +36,7 @@ Nuggets with other depenencies are listed here.
 
 |Debian 6.0|	FreeBSD|	RHEL 6.0|	Ubuntu 10.4|
 |---|---|---|---|
-|clamav	security/clamav	clamav	clamav|
+|clamav|	security/clamav|	clamav|	clamav|
 |libclamav-dev|	N/A|	clamav-devel|	libclamav-dev|
 |N/A|	N/A|	clamav-update|	N/A|
 
