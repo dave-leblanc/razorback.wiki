@@ -1,0 +1,2 @@
+VirusTotal Configuration
+You will need to create an account with [VirusTotal](https://www.virustotal.com). After you have created the account you will be able to get your [API](https://www.virustotal.com/en/documentation/public-api/) key. Once you have this you can copy the sample configuration file to rzb_virustotal.conf and update the key to your key.
