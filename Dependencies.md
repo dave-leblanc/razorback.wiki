@@ -121,7 +121,7 @@ Ubuntu no longer maintains up to date clamav packages in the main repository. He
 
 Add the following line to /etc/apt/sources.list
 
-````
+```
 deb http://ppa.launchpad.net/ubuntu-clamav/ppa/ubuntu lucid main
 ```
 
