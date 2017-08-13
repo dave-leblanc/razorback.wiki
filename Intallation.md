@@ -64,7 +64,9 @@ For Ubuntu and Debian we like this guide: http://www.jmkg.co.uk/2010/08/31/insta
 
 At the very minimum you will need to enable stomp in the transporConnectors section of activemq.xml:
 
-`<transportConnector name="stomp" uri="stomp://0.0.0.0:61612?transport.closeAsync=false"/>`
+```
+<transportConnector name="stomp" uri="stomp://0.0.0.0:61612?transport.closeAsync=false"/>
+```
 
 If you wish to use authentication or SSL you will need to configure ActiveMQ for them using the following references:
 
