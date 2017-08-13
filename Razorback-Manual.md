@@ -1,13 +1,11 @@
-* Installation
-  * Dependencies
-* Configuration
-  * API
-  * Dispatcher
+* [Installation](Installation)
+  * [Dependencies](Dependencies)
+* [Configuration](Configuration)
+  * [API](API)
+  * [Dispatcher](Dispatcher)
   * Nuggets
-    * Avast
-    * AVG
-    * OfficeCat
-    * PDFDissector
-    * Snort
-    * VirusTotal
-    * Yara
+    * [OfficeCat](OfficeCat)
+    * [PDFDissector](PDFDissector)
+    * [Snort](Snort)
+    * [VirusTotal](VirusTotal)
+    * [Yara](Yara)
