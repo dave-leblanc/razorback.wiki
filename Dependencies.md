@@ -4,7 +4,7 @@
 The API and dispatcher require the following packages to be installed.
 
 |Debian 6.0|	FreeBSD|	RHEL 6.0|	Ubuntu 10.4|
-|---------|---|---|---|
+|---|---|---|---|
 |uuid-dev|	misc/e2fsprogs-uuid|	libuuid-devel|	uuid-dev|
 |libmagic-dev|	N/A|	file-devel|	libmagic-dev|
 |libmemcached-dev|	database/libmemcached|	libmemcached-devel|	libmemcached-dev|
@@ -34,10 +34,11 @@ Nuggets with other depenencies are listed here.
 
 ### clamavNugget
 
-**Debian 6.0	FreeBSD	RHEL 6.0	Ubuntu 10.4**
-clamav	security/clamav	clamav	clamav
-libclamav-dev	N/A	clamav-devel	libclamav-dev
-N/A	N/A	clamav-update	N/A
+|Debian 6.0|	FreeBSD|	RHEL 6.0|	Ubuntu 10.4|
+|---|---|---|---|
+|clamav	security/clamav	clamav	clamav|
+|libclamav-dev|	N/A|	clamav-devel|	libclamav-dev|
+|N/A|	N/A|	clamav-update|	N/A|
 
 ### Debian 6.0
 
@@ -152,15 +153,17 @@ The file system monitor nugget has multiple backends, we recommend that users us
 
 FAM backend:
 
-**Debian 6.0	FreeBSD	RHEL 6.0	Ubuntu 10.4**
-libfam-dev	devel/fam	N/A	libfam-dev
-fam	N/A	N/A	fam
+|Debian 6.0|	FreeBSD|	RHEL 6.0|	Ubuntu 10.4|
+|---|---|---|---|
+|libfam-dev|	devel/fam|	N/A|	libfam-dev|
+|fam|	N/A|	N/A|	fam|
 
 Inotify backend:
 
-**Debian 6.0	FreeBSD	RHEL 6.0	Ubuntu 10.4**
-libinotifytools0-dev	N/A	inotify-tools-devel	libinotifytools0-dev
-libinotifytools0	N/A	N/A	libinotifytools0
+|Debian 6.0|	FreeBSD|	RHEL 6.0|	Ubuntu 10.4|
+|---|---|---|---|
+libinotifytools0-dev|	N/A|	inotify-tools-devel|	libinotifytools0-dev|
+libinotifytools0|	N/A|	N/A|	libinotifytools0|
 
 ### FreeBSD 8.1
 
@@ -170,8 +173,9 @@ The inotify packages are in the EPEL-testing repo. Unfortunately the fam backend
 
 ## officeCat
 
-**Debian 6.0	FreeBSD	RHEL 6.0	Ubuntu 10.4**
-wine	emulators/wine	wine	wine
+|Debian 6.0|	FreeBSD|	RHEL 6.0|	Ubuntu 10.4|
+|---|---|---|---|
+|wine|	emulators/wine|	wine|	wine|
 
 ### FreeBSD
 
@@ -214,8 +218,9 @@ yum install wine
 
 IMPORTANT: This nugget requires a license for Zynamics PDF Dissector.
 
-**Debian 6.0	FreeBSD	RHEL 6.0	Ubuntu 10.4**
-Manual	lang/jython	Manual	Manual
+|Debian 6.0|	FreeBSD|	RHEL 6.0|	Ubuntu 10.4|
+|---|---|---|---|
+|Manual|	lang/jython|	Manual|	Manual|
 
 ### FreeBSD 8.1
 
@@ -227,11 +232,12 @@ Every other OS packages Jython 2.2.X. This is not compatible with this nugget, y
 
 ## snort
 
-**Debian 6.0	FreeBSD	RHEL 6.0	Ubuntu 10.4**
-libpcap-dev	net/libpcap	libpcap-devel	libpcap-dev
-libdumbnet-dev	net/libdnet	libdnet-devel	libdumbnet-dev
-flex	N/A	flex	flex
-bison	devel/bison	bison	bison
+|Debian 6.0|	FreeBSD|	RHEL 6.0|	Ubuntu 10.4|
+|---|---|---|---|
+|libpcap-dev|	net/libpcap|	libpcap-devel|	libpcap-dev|
+|libdumbnet-dev|	net/libdnet|	libdnet-devel|	libdumbnet-dev|
+|flex|	N/A|	flex|	flex|
+|bison|	devel/bison|	bison|	bison|
 
 Download and install daq 0.5 from here
 
