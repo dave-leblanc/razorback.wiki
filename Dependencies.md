@@ -3,21 +3,22 @@
 
 The API and dispatcher require the following packages to be installed.
 
-**Debian 6.0	FreeBSD	RHEL 6.0	Ubuntu 10.4**
-uuid-dev	misc/e2fsprogs-uuid	libuuid-devel	uuid-dev
-libmagic-dev	N/A	file-devel	libmagic-dev
-libmemcached-dev	database/libmemcached	libmemcached-devel	libmemcached-dev
-libssl-dev	N/A	openssl-devel	libssl-dev
-libconfig8-dev	devel/libconfig	libconfig-devel	libconfig8-dev
-libpcre3-dev	devel/pcre	pcre-devel	libpcre3-dev
-libmysqlclient-dev	databases/mysql51-client	mysql-libs	libmysqlclient-dev
-make	devel/gmake	make	make
-libtool	devel/libtool	libtool	libtool
-autoconf	devel/autoconf	autoconf	autoconf
-automake	devel/automake	automake	automake
-libcurl4-openssl-dev	ftp/curl	libcurl-devel	libcurl4-openssl-dev
-libcli-dev	devel/libcli	libcli-devel	libcli-dev
-libjson0-dev	devel/json-c	json-c-devel	libjson0-dev
+|Debian 6.0|	FreeBSD|	RHEL 6.0|	Ubuntu 10.4|
+|---------|---|---|---|
+|uuid-dev|	misc/e2fsprogs-uuid|	libuuid-devel|	uuid-dev|
+|libmagic-dev|	N/A|	file-devel|	libmagic-dev|
+|libmemcached-dev|	database/libmemcached|	libmemcached-devel|	libmemcached-dev|
+|libssl-dev|	N/A|	openssl-devel|	libssl-dev|
+|libconfig8-dev|	devel/libconfig|	libconfig-devel|	libconfig8-dev|
+|libpcre3-dev|	devel/pcre|	pcre-devel|	libpcre3-dev|
+|libmysqlclient-dev|	databases/mysql51-client|	mysql-libs|	libmysqlclient-dev|
+|make|	devel/gmake|	make|	make|
+|libtool|	devel/libtool|	libtool|	libtool|
+|autoconf|	devel/autoconf|	autoconf|	autoconf|
+|automake|	devel/automake|	automake|	automake|
+|libcurl4-openssl-dev|	ftp/curl|	libcurl-devel|	libcurl4-openssl-dev|
+|libcli-dev|	devel/libcli|	libcli-devel|	libcli-dev|
+|libjson0-dev|	devel/json-c|	json-c-devel|	libjson0-dev|
 
 ## RHEL 6.0 Note
 
