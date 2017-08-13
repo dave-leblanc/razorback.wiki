@@ -3,7 +3,7 @@
 * [Configuration](Configuration)
   * [API](API)
   * [Dispatcher](Dispatcher)
-  * Nuggets
+  * [Nuggets](Nuggets)
     * [OfficeCat](OfficeCat)
     * [PDFDissector](PDFDissector)
     * [Snort](Snort)
