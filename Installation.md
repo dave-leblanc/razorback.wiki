@@ -3,15 +3,29 @@ There are two routes that can be taken to install razorback, the first is using 
 
 ## Supported Operating Systems and Platforms
 
-We currently support the following platforms:
+### Currently supported Operating Systems and Platforms
+I'm currently developing for one platform
 
 * CentOS 7.0
 
-Previously supported Operating Systems and Platforms
+### Previously supported Operating Systems and Platforms
 * Debian 6.0
 * FreeBSD 8.1
 * Redhat Enterprise Linux 6.0
 * Ubuntu 10.04 LTS
+
+### Future supported Operating Systems and Platforms
+OS versions will be supported by razorback only as long as the OS version itself is supported by its distributor. 
+
+* Debian 7.0+ 
+* FreeBSD 10.3+
+* Redhat Enterprise Linux 6.9+
+* CentOS 6.9+
+* Ubuntu 14.04+*
+
+
+*There are currently library support issues in compiling on Ubuntu
+
 
 We support these OS's on both i386 and amd64/x86_64 hardware.
 
