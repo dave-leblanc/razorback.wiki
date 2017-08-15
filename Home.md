@@ -3,7 +3,7 @@ IMPORTANT before submitting patches or enhancements to Razorback you must read a
 
 ## Razorback Documentation
 
-* [Developer Guide](https://github.com/dave-leblanc/razorback/raw/master/Razorback%20Developers%20Guide.pdf)
+* [Developer Guide](https://github.com/dave-leblanc/razorback/raw/master/Razorback%20Developers%20Guide.pdf) (3/2/11)
 * [Razorback Manual](Razorback-Manual)
 * [API Documentation](API-Documentation)
 
